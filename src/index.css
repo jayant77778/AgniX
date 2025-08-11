@@ -1,0 +1,31 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Press Start 2P', 'Segoe UI', 'Roboto', sans-serif;
+  background: linear-gradient(135deg, #0f2027 0%, #2c5364 50%, #1a2980 100%);
+  color: #00ffea;
+}
+
+code {
+  font-family: 'VT323', 'Fira Mono', monospace;
+  color: #ff00cc;
+}
+
+#root {
+  min-height: 100vh;
+  background: url('https://www.transparenttextures.com/patterns/pixel-weave.png');
+  box-shadow: 0 0 40px #00ffea inset;
+}
+
+/* Add neon border and pixel effects for gaming theme */
+.card, .feature-card, .chip {
+  border: 2px solid #00ffea;
+  box-shadow: 0 0 16px #ff00cc, 0 0 8px #00ffea inset;
+  background: rgba(20, 20, 40, 0.95);
+  color: #fff;
+  font-family: 'Press Start 2P', monospace;
+}
